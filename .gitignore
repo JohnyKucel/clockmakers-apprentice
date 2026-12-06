@@ -1,0 +1,7 @@
+kit/
+kit.tar.gz
+requirements.json
+comp-live.json
+out1/
+out2/
+playtest.py
